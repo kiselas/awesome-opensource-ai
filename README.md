@@ -860,6 +860,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server, so AI agents such as Claude Code, Codex or Cursor and people edit the same non-destructive multi-track timeline. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=social)
 - [ultrafast](https://github.com/ultrafastmov/ultrafast) - GPU video engine built for AI agents to drive through its MCP server and skill: a video is a JSON document of footage, text, shapes, captions, charts and 3D that the agent checks, previews as frames and exports to MP4, WebM, ProRes or GIF. Dual MIT/Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ultrafastmov/ultrafast?style=social)
 - [MagoStudio](https://github.com/MagoStudio/MagoStudio) - Desktop AI video studio for script-to-video production with storyboards and consistent scenes, or footage transformation, using local GPU rendering. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/MagoStudio/MagoStudio?style=social)
+- [Every frame is code](https://github.com/kiselas/every-frame-is-code) - Agent skill and render tools with which coding agents draw films, explainers and vertical shorts in HTML/JS and export them to MP4 frame by frame, with optional voice-over and local music generation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kiselas/every-frame-is-code?style=social)
 
 #### Audio / Music / Voice Generation
 
