@@ -27,7 +27,6 @@ Prefer projects with:
 - Clear documentation or examples
 - Active maintenance or obvious ongoing relevance
 - Concrete usefulness for AI builders, researchers, operators, or learners
-- A meaningful distinction from similar projects
 
 Avoid projects with:
 
@@ -45,15 +44,9 @@ This list is curated, not exhaustive. Inclusion is based on maintainer judgment,
 
 ## Current, Not Historical
 
-The AI ecosystem changes quickly. Prefer current, useful representatives over keeping old entries by default.
+The AI ecosystem changes quickly. Prefer actively maintained, useful projects over keeping stale or abandoned entries around.
 
-When a newer version or better-maintained project clearly replaces an older one, update or replace the entry instead of accumulating stale alternatives.
-
-Use this test:
-
-> Would someone using this list today benefit from seeing both entries, or only the current best representative?
-
-Keep multiple related entries only when they serve meaningfully different use cases.
+When a newer version clearly supersedes an unmaintained predecessor, update or replace the stale entry. Multiple active projects in the same category are welcome — readers benefit from seeing real open-source alternatives.
 
 ---
 
@@ -103,7 +96,7 @@ Bad description:
 
 ## Pull Request Checklist
 
-Use the [pull request template](.github/pull_request_template.md) and link to the evidence for each eligibility requirement. Explain what the project helps people do and how it differs from existing entries.
+Use the [pull request template](.github/pull_request_template.md) and link to the evidence for each eligibility requirement. Explain what the project helps people do.
 
 ---
 
@@ -119,8 +112,8 @@ Each entry should be useful to someone browsing that category. Do not add projec
 
 Maintainers may:
 
-- Accept projects that meet the eligibility requirements and offer a distinct benefit to readers
-- Reject popular projects that are off-topic, shallow, abandoned, or mostly hype
+- Accept projects that meet the eligibility requirements and are useful to readers, including active alternatives to existing entries
+- Reject projects that are off-topic, shallow, abandoned, or mostly hype regardless of star count
 - Edit descriptions for accuracy and tone
 - Move entries between sections
 - Remove entries that become stale, misleading, or no longer useful
